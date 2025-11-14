@@ -1,0 +1,462 @@
+2025-11-14 15:22:43,858 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-11-14 15:22:44,145 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2025-11-14 15:22:44,327 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-11-14 15:22:44,488 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=25, max_concurrent_llm_calls=50
+2025-11-14 15:22:46,005 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-14 15:22:46,182 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2025-11-14 15:22:46,330 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-14 15:22:46,521 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-11-14 15:22:46,738 - Knowledge - INFO - load persisted knowledge: end
+2025-11-14 15:22:46,924 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2025-11-14 15:22:47,161 - Knowledge - INFO - Redis support added with prefix knowledge:b7042fn:
+2025-11-14 15:22:47,391 - Knowledge - INFO - Starting knowledge initialization for ID: am1p39-b7042fn
+2025-11-14 15:22:47,534 - Knowledge - INFO - 🔍 Checking Redis for build_id: b7042fn
+2025-11-14 15:22:47,693 - Knowledge - INFO - 🔍 Full session ID: am1p39-b7042fn
+2025-11-14 15:22:47,844 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b7042fn:
+2025-11-14 15:22:48,003 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2025-11-14 15:22:48,181 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-14 15:22:48,342 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b7042fn
+2025-11-14 15:22:50,523 - Knowledge - WARNING - ❌ No Redis cache found
+2025-11-14 15:22:52,522 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2025-11-14 15:22:52,765 - Knowledge - INFO - load persisted docinfo: begin
+2025-11-14 15:22:52,933 - Knowledge - INFO - load persisted docinfo: end
+2025-11-14 15:22:53,097 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-14 15:22:53,241 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2025-11-14 15:22:53,435 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-14 15:22:53,612 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b7042fn
+2025-11-14 15:22:55,563 - Knowledge - WARNING - ❌ No Redis cache found
+2025-11-14 15:22:55,740 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2025-11-14 15:22:55,929 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-14 15:22:56,090 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-11-14 15:22:56,242 - Knowledge - INFO - load persisted knowledge: end
+2025-11-14 15:22:56,408 - Knowledge - INFO - 📁 Disk load complete in 3.69s
+2025-11-14 15:22:56,559 - Knowledge - INFO - Populating ingest queue with source files...
+2025-11-14 15:22:56,866 - Knowledge - INFO - Added 91 files from /app/data/T0015/225166/b7042fn/docugami-python-225166 to ingest queue
+2025-11-14 15:22:57,017 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2025-11-14 15:22:57,208 - Knowledge - INFO - knowledge worker kw1 start
+2025-11-14 15:22:57,208 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2025-11-14 15:22:57,362 - Knowledge - INFO - [kw1] Queue=91, InProgress=0, PendingWorkers=0/1, Completed=0/91 (0.0%)
+2025-11-14 15:22:57,468 - Knowledge - INFO - knowledge worker kw2 start
+2025-11-14 15:22:57,468 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2025-11-14 15:22:57,581 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=91, active_workers=0/2
+2025-11-14 15:22:57,653 - Knowledge - INFO - [kw2] Queue=91, InProgress=0, PendingWorkers=0/2, Completed=0/91 (0.0%)
+2025-11-14 15:22:57,792 - Knowledge - INFO - knowledge worker kw3 start
+2025-11-14 15:22:57,792 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2025-11-14 15:22:57,905 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_proxy.py
+2025-11-14 15:22:57,977 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=91, active_workers=1/3
+2025-11-14 15:22:58,102 - Knowledge - INFO - [kw3] Queue=81, InProgress=0, PendingWorkers=1/3, Completed=0/91 (0.0%)
+2025-11-14 15:22:58,174 - Knowledge - INFO - knowledge worker kw4 start
+2025-11-14 15:22:58,174 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2025-11-14 15:22:58,276 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_transform.py
+2025-11-14 15:22:58,352 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_models.py
+2025-11-14 15:22:58,436 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=81, active_workers=2/4
+2025-11-14 15:22:58,568 - Knowledge - INFO - [kw4] Queue=71, InProgress=0, PendingWorkers=2/4, Completed=0/91 (0.0%)
+2025-11-14 15:22:58,670 - Knowledge - INFO - knowledge worker kw5 start
+2025-11-14 15:22:58,671 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2025-11-14 15:22:58,772 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_logs.py
+2025-11-14 15:22:58,851 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_resource.py
+2025-11-14 15:22:58,922 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/documents/content_upload_params.py
+2025-11-14 15:22:58,993 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=71, active_workers=3/5
+2025-11-14 15:22:59,070 - Knowledge - INFO - [kw5] Queue=61, InProgress=0, PendingWorkers=3/5, Completed=0/91 (0.0%)
+2025-11-14 15:22:59,135 - Knowledge - INFO - knowledge worker kw6 start
+2025-11-14 15:22:59,135 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2025-11-14 15:22:59,215 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_logs.py (ext=.py, size=780)
+2025-11-14 15:22:59,355 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_resource.py (ext=.py, size=1082)
+2025-11-14 15:22:59,420 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/documents/content_upload_params.py (ext=.py, size=401)
+2025-11-14 15:22:59,496 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/project.py
+2025-11-14 15:22:59,622 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=61, active_workers=4/6
+2025-11-14 15:22:59,747 - Knowledge - INFO - [kw6] Queue=51, InProgress=0, PendingWorkers=4/6, Completed=0/91 (0.0%)
+2025-11-14 15:22:59,811 - Knowledge - INFO - knowledge worker kw7 start
+2025-11-14 15:22:59,811 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2025-11-14 15:22:59,873 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/__init__.py
+2025-11-14 15:22:59,936 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/pagination.py
+2025-11-14 15:23:00,004 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/documents/__init__.py
+2025-11-14 15:23:00,123 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/project.py (ext=.py, size=1119)
+2025-11-14 15:23:00,212 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/contents.py
+2025-11-14 15:23:00,275 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=51, active_workers=5/7
+2025-11-14 15:23:00,346 - Knowledge - INFO - [kw7] Queue=41, InProgress=0, PendingWorkers=5/7, Completed=0/91 (0.0%)
+2025-11-14 15:23:00,440 - Knowledge - INFO - knowledge worker kw8 start
+2025-11-14 15:23:00,440 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2025-11-14 15:23:00,540 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/__init__.py (ext=.py, size=1907)
+2025-11-14 15:23:00,624 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_files.py
+2025-11-14 15:23:00,703 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/documents/__init__.py (ext=.py, size=168)
+2025-11-14 15:23:00,809 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset.py
+2025-11-14 15:23:00,923 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/__init__.py
+2025-11-14 15:23:00,998 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/documents.py
+2025-11-14 15:23:01,080 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=41, active_workers=6/8
+2025-11-14 15:23:01,163 - Knowledge - INFO - [kw8] Queue=31, InProgress=0, PendingWorkers=6/8, Completed=0/91 (0.0%)
+2025-11-14 15:23:01,270 - Knowledge - INFO - knowledge worker kw9 start
+2025-11-14 15:23:01,271 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2025-11-14 15:23:01,343 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_utils.py
+2025-11-14 15:23:01,406 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_client.py
+2025-11-14 15:23:01,556 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifacts/content_upload_params.py
+2025-11-14 15:23:01,619 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset.py (ext=.py, size=648)
+2025-11-14 15:23:01,721 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/__init__.py (ext=.py, size=530)
+2025-11-14 15:23:01,791 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/__init__.py
+2025-11-14 15:23:01,897 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/mypy.ini
+2025-11-14 15:23:01,984 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=31, active_workers=7/9
+2025-11-14 15:23:02,084 - Knowledge - INFO - [kw9] Queue=21, InProgress=0, PendingWorkers=7/9, Completed=0/91 (0.0%)
+2025-11-14 15:23:02,201 - Knowledge - INFO - knowledge worker kw10 start
+2025-11-14 15:23:02,202 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2025-11-14 15:23:02,285 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_streaming.py
+2025-11-14 15:23:02,393 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_response.py
+2025-11-14 15:23:02,508 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifacts/content_upload_params.py (ext=.py, size=482)
+2025-11-14 15:23:02,582 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/document_list_params.py
+2025-11-14 15:23:02,655 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/artifacts.py
+2025-11-14 15:23:02,758 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/__init__.py (ext=.py, size=521)
+2025-11-14 15:23:02,833 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/mypy.ini (ext=.ini, size=1269)
+2025-11-14 15:23:02,906 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/documents/__init__.py
+2025-11-14 15:23:02,977 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=21, active_workers=8/10
+2025-11-14 15:23:03,083 - Knowledge - INFO - [kw10] Queue=11, InProgress=0, PendingWorkers=8/10, Completed=0/91 (0.0%)
+2025-11-14 15:23:03,161 - Knowledge - INFO - knowledge worker kw11 start
+2025-11-14 15:23:03,161 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2025-11-14 15:23:03,261 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_exceptions.py
+2025-11-14 15:23:03,330 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook_list_params.py
+2025-11-14 15:23:03,452 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifacts/__init__.py
+2025-11-14 15:23:03,562 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/document_list_params.py (ext=.py, size=1201)
+2025-11-14 15:23:03,626 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/contents.py
+2025-11-14 15:23:03,742 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/__init__.py
+2025-11-14 15:23:03,828 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/README.md
+2025-11-14 15:23:03,901 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/documents/__init__.py (ext=.py, size=53)
+2025-11-14 15:23:04,016 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_models.py
+2025-11-14 15:23:04,091 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=11, active_workers=9/11
+2025-11-14 15:23:04,162 - Knowledge - INFO - [kw11] Queue=1, InProgress=0, PendingWorkers=9/11, Completed=0/91 (0.0%)
+2025-11-14 15:23:04,278 - Knowledge - INFO - knowledge worker kw12 start
+2025-11-14 15:23:04,278 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2025-11-14 15:23:04,350 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_version.py
+2025-11-14 15:23:04,417 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook_list_params.py (ext=.py, size=805)
+2025-11-14 15:23:04,487 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifacts/__init__.py (ext=.py, size=168)
+2025-11-14 15:23:04,561 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/__init__.py
+2025-11-14 15:23:04,670 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/__init__.py
+2025-11-14 15:23:04,774 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/__init__.py (ext=.py, size=1217)
+2025-11-14 15:23:04,875 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/README.md (ext=.md, size=9618)
+2025-11-14 15:23:04,953 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/artifacts/test_contents.py
+2025-11-14 15:23:05,016 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_models.py (ext=.py, size=16290)
+2025-11-14 15:23:05,095 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/CHANGELOG.md
+2025-11-14 15:23:05,181 - Knowledge - INFO - Batch sizing: calculated=1, max_allowed=25, queue=1, active_workers=10/12
+2025-11-14 15:23:05,409 - Knowledge - INFO - knowledge worker kw13 start
+2025-11-14 15:23:05,410 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2025-11-14 15:23:05,493 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_version.py (ext=.py, size=127)
+2025-11-14 15:23:05,589 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/document_list_params.py
+2025-11-14 15:23:05,670 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifact.py
+2025-11-14 15:23:05,773 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/__init__.py (ext=.py, size=246)
+2025-11-14 15:23:05,898 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/__init__.py (ext=.py, size=530)
+2025-11-14 15:23:05,947 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_types.py
+2025-11-14 15:23:06,058 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_streaming.py
+2025-11-14 15:23:06,225 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/artifacts/test_contents.py (ext=.py, size=6039)
+2025-11-14 15:23:06,333 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_qs.py
+2025-11-14 15:23:06,460 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/CHANGELOG.md (ext=.md, size=495)
+2025-11-14 15:23:06,698 - Knowledge - INFO - knowledge worker kw14 start
+2025-11-14 15:23:06,698 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2025-11-14 15:23:06,790 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_compat.py
+2025-11-14 15:23:06,861 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/document_list_params.py (ext=.py, size=1467)
+2025-11-14 15:23:06,924 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifact.py (ext=.py, size=706)
+2025-11-14 15:23:07,031 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/document_dgml_response.py
+2025-11-14 15:23:07,153 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/projects.py
+2025-11-14 15:23:07,233 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/lib/upload.py
+2025-11-14 15:23:07,301 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_streaming.py (ext=.py, size=2304)
+2025-11-14 15:23:07,381 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/artifacts/__init__.py
+2025-11-14 15:23:07,487 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_qs.py (ext=.py, size=3202)
+2025-11-14 15:23:07,553 - Knowledge - INFO - Processing batch of 1 files
+2025-11-14 15:23:07,726 - Knowledge - INFO - knowledge worker kw15 start
+2025-11-14 15:23:07,727 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2025-11-14 15:23:07,815 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_qs.py
+2025-11-14 15:23:07,889 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook_create_params.py
+2025-11-14 15:23:07,957 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifact_list_params.py
+2025-11-14 15:23:08,035 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/document_dgml_response.py (ext=.py, size=118)
+2025-11-14 15:23:08,120 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/__init__.py
+2025-11-14 15:23:08,210 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/__init__.py
+2025-11-14 15:23:08,288 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_utils/test_proxy.py
+2025-11-14 15:23:08,426 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/artifacts/__init__.py (ext=.py, size=53)
+2025-11-14 15:23:08,509 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_files.py
+2025-11-14 15:23:08,576 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/CHANGELOG.md
+2025-11-14 15:23:08,829 - Knowledge - INFO - knowledge worker kw16 start
+2025-11-14 15:23:08,829 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2025-11-14 15:23:08,914 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_proxy.py (small file (2302 bytes))
+2025-11-14 15:23:08,990 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook_create_params.py (ext=.py, size=861)
+2025-11-14 15:23:09,096 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifact_list_params.py (ext=.py, size=1103)
+2025-11-14 15:23:09,200 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/__init__.py
+2025-11-14 15:23:09,272 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/__init__.py (ext=.py, size=530)
+2025-11-14 15:23:09,358 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/__init__.py (ext=.py, size=1937)
+2025-11-14 15:23:09,467 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_utils/test_proxy.py (ext=.py, size=689)
+2025-11-14 15:23:09,577 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/__init__.py
+2025-11-14 15:23:09,681 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_files.py (ext=.py, size=1578)
+2025-11-14 15:23:09,932 - Knowledge - INFO - knowledge worker kw17 start
+2025-11-14 15:23:09,934 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2025-11-14 15:23:10,116 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/project_list_params.py
+2025-11-14 15:23:10,185 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/__init__.py
+2025-11-14 15:23:10,273 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/__init__.py (ext=.py, size=737)
+2025-11-14 15:23:10,348 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/webhooks.py
+2025-11-14 15:23:10,464 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_base_client.py
+2025-11-14 15:23:10,532 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/utils.py
+2025-11-14 15:23:10,646 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/__init__.py (ext=.py, size=53)
+2025-11-14 15:23:10,735 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_client.py
+2025-11-14 15:23:10,900 - Knowledge - INFO - knowledge worker kw18 start
+2025-11-14 15:23:10,900 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2025-11-14 15:23:10,979 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/project_list_params.py (ext=.py, size=1039)
+2025-11-14 15:23:11,076 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/__init__.py (ext=.py, size=208)
+2025-11-14 15:23:11,187 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset_list_params.py
+2025-11-14 15:23:11,281 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/workspaces.py
+2025-11-14 15:23:11,374 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/noxfile.py
+2025-11-14 15:23:11,489 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/utils.py (ext=.py, size=3598)
+2025-11-14 15:23:11,567 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/test_artifacts.py
+2025-11-14 15:23:11,645 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_client.py (ext=.py, size=50976)
+2025-11-14 15:23:11,844 - Knowledge - INFO - knowledge worker kw19 start
+2025-11-14 15:23:11,844 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2025-11-14 15:23:11,993 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/document.py
+2025-11-14 15:23:12,074 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset_list_params.py (ext=.py, size=870)
+2025-11-14 15:23:12,146 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/docsets.py
+2025-11-14 15:23:12,241 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/noxfile.py (ext=.py, size=295)
+2025-11-14 15:23:12,344 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_projects.py
+2025-11-14 15:23:12,412 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/test_artifacts.py (ext=.py, size=6350)
+2025-11-14 15:23:12,513 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/conftest.py
+2025-11-14 15:23:12,716 - Knowledge - INFO - knowledge worker kw20 start
+2025-11-14 15:23:12,792 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/document.py (ext=.py, size=1134)
+2025-11-14 15:23:12,862 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset_create_params.py
+2025-11-14 15:23:13,067 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/pyproject.toml
+2025-11-14 15:23:13,189 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_projects.py (ext=.py, size=5258)
+2025-11-14 15:23:13,271 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/docsets/test_documents.py
+2025-11-14 15:23:13,381 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/conftest.py (ext=.py, size=335)
+2025-11-14 15:23:13,546 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/workspace.py
+2025-11-14 15:23:13,669 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset_create_params.py (ext=.py, size=480)
+2025-11-14 15:23:13,772 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/pyproject.toml (ext=.toml, size=3445)
+2025-11-14 15:23:13,851 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_webhooks.py
+2025-11-14 15:23:13,942 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/docsets/test_documents.py (ext=.py, size=8631)
+2025-11-14 15:23:14,017 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_extract_files.py
+2025-11-14 15:23:14,086 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/workspace.py (ext=.py, size=927)
+2025-11-14 15:23:14,205 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_constants.py
+2025-11-14 15:23:14,304 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/api.md
+2025-11-14 15:23:14,425 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_webhooks.py (ext=.py, size=7557)
+2025-11-14 15:23:14,526 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/docsets/__init__.py
+2025-11-14 15:23:14,647 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_extract_files.py (ext=.py, size=1943)
+2025-11-14 15:23:14,732 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook.py
+2025-11-14 15:23:14,844 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_constants.py (ext=.py, size=379)
+2025-11-14 15:23:14,918 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/api.md (ext=.md, size=6828)
+2025-11-14 15:23:15,025 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_documents.py
+2025-11-14 15:23:15,101 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/docsets/__init__.py (ext=.py, size=53)
+2025-11-14 15:23:15,177 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_required_args.py
+2025-11-14 15:23:15,282 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook.py (ext=.py, size=1111)
+2025-11-14 15:23:15,352 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/documents.py
+2025-11-14 15:23:15,559 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_documents.py (ext=.py, size=5615)
+2025-11-14 15:23:15,636 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_docsets.py
+2025-11-14 15:23:15,708 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_required_args.py (ext=.py, size=3059)
+2025-11-14 15:23:15,857 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:15,967 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_workspaces.py
+2025-11-14 15:23:16,039 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_docsets.py (ext=.py, size=7056)
+2025-11-14 15:23:16,119 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/__init__.py
+2025-11-14 15:23:16,199 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/documents/content_upload_params.py
+2025-11-14 15:23:16,276 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_workspaces.py (ext=.py, size=2134)
+2025-11-14 15:23:16,344 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/__init__.py
+2025-11-14 15:23:16,420 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/__init__.py (ext=.py, size=53)
+2025-11-14 15:23:16,499 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/documents/__init__.py
+2025-11-14 15:23:16,582 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/documents/test_contents.py
+2025-11-14 15:23:16,665 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/__init__.py (ext=.py, size=53)
+2025-11-14 15:23:16,739 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_deepcopy.py
+2025-11-14 15:23:16,814 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifacts/content_upload_params.py
+2025-11-14 15:23:16,883 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/documents/test_contents.py (ext=.py, size=5160)
+2025-11-14 15:23:16,986 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_transform.py
+2025-11-14 15:23:17,075 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_deepcopy.py (ext=.py, size=1566)
+2025-11-14 15:23:17,224 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifacts/__init__.py
+2025-11-14 15:23:17,418 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:17,444 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_transform.py (ext=.py, size=8767)
+2025-11-14 15:23:17,548 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/225166/b7042fn/docugami-python-225166/release-please-config.json
+2025-11-14 15:23:17,665 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifact.py
+2025-11-14 15:23:17,753 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/mypy.ini
+2025-11-14 15:23:17,890 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:17,923 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/release-please-config.json (ext=.json, size=1272)
+2025-11-14 15:23:18,015 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/artifact_list_params.py
+2025-11-14 15:23:18,092 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/README.md
+2025-11-14 15:23:18,175 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/documents/__init__.py
+2025-11-14 15:23:18,452 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/projects/__init__.py
+2025-11-14 15:23:18,468 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:18,534 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_streaming.py
+2025-11-14 15:23:18,602 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/artifacts/test_contents.py
+2025-11-14 15:23:18,686 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/document.py
+2025-11-14 15:23:18,766 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_models.py
+2025-11-14 15:23:18,855 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_utils/test_proxy.py
+2025-11-14 15:23:18,930 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/artifacts/__init__.py
+2025-11-14 15:23:19,033 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/workspace.py
+2025-11-14 15:23:19,102 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_qs.py
+2025-11-14 15:23:19,187 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/utils.py
+2025-11-14 15:23:19,279 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/__init__.py
+2025-11-14 15:23:19,373 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook.py
+2025-11-14 15:23:19,503 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_files.py
+2025-11-14 15:23:19,584 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_projects.py
+2025-11-14 15:23:19,695 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/projects/test_artifacts.py
+2025-11-14 15:23:19,881 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_client.py
+2025-11-14 15:23:19,990 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_webhooks.py
+2025-11-14 15:23:20,082 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/docsets/test_documents.py
+2025-11-14 15:23:20,161 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/conftest.py
+2025-11-14 15:23:20,247 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_documents.py
+2025-11-14 15:23:20,337 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/docsets/__init__.py
+2025-11-14 15:23:20,407 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_extract_files.py
+2025-11-14 15:23:20,486 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_workspaces.py
+2025-11-14 15:23:20,569 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/test_docsets.py
+2025-11-14 15:23:20,652 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_required_args.py
+2025-11-14 15:23:20,674 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 270, Duration: 0ms
+2025-11-14 15:23:20,727 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/documents/test_contents.py
+2025-11-14 15:23:20,841 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/api_resources/__init__.py
+2025-11-14 15:23:20,919 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/__init__.py
+2025-11-14 15:23:21,001 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 328ms
+2025-11-14 15:23:21,185 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_transform.py
+2025-11-14 15:23:21,286 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/tests/test_deepcopy.py
+2025-11-14 15:23:21,355 - Knowledge - INFO - Progress: 45.1% | Files: 41/91 | Rate: 1.11 files/sec | Queue: 0
+2025-11-14 15:23:21,682 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/release-please-config.json
+2025-11-14 15:23:27,766 - Knowledge - INFO - [LLM_CALL] Completed: documents.py:chunk1, Duration: 11855ms, PromptTokens: 6126, CompletionTokens: 467, Cost: $0.00080
+2025-11-14 15:23:27,981 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/documents.py
+2025-11-14 15:23:27,982 - Knowledge - INFO - [LLM_CALL] Completed: _qs.py:chunk1, Duration: 9565ms, PromptTokens: 2864, CompletionTokens: 409, Cost: $0.00045
+2025-11-14 15:23:28,262 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_qs.py
+2025-11-14 15:23:28,325 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:29,145 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/project.py
+2025-11-14 15:23:30,009 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset.py
+2025-11-14 15:23:30,465 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/document_list_params.py
+2025-11-14 15:23:30,778 - Knowledge - INFO - [LLM_CALL] Completed: _exceptions.py:chunk1, Duration: 17904ms, PromptTokens: 2274, CompletionTokens: 584, Cost: $0.00046
+2025-11-14 15:23:30,917 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/__init__.py
+2025-11-14 15:23:30,953 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_exceptions.py
+2025-11-14 15:23:31,114 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docsets/document_dgml_response.py
+2025-11-14 15:23:31,398 - Knowledge - INFO - Fast-tracked /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/workspaces.py (small file (2977 bytes))
+2025-11-14 15:23:31,559 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/__init__.py
+2025-11-14 15:23:31,636 - Knowledge - INFO - [LLM_CALL] Completed: _transform.py:chunk1, Duration: 21627ms, PromptTokens: 3964, CompletionTokens: 634, Cost: $0.00065
+2025-11-14 15:23:32,105 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_transform.py
+2025-11-14 15:23:32,107 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset_list_params.py
+2025-11-14 15:23:33,197 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/docset_create_params.py
+2025-11-14 15:23:33,814 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_constants.py
+2025-11-14 15:23:34,339 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/documents.py
+2025-11-14 15:23:35,739 - Knowledge - INFO - [LLM_CALL] Completed: _streaming.py:chunk1, Duration: 24098ms, PromptTokens: 3618, CompletionTokens: 786, Cost: $0.00068
+2025-11-14 15:23:36,644 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_streaming.py
+2025-11-14 15:23:38,141 - Knowledge - INFO - [LLM_CALL] Completed: _compat.py:chunk1, Duration: 23069ms, PromptTokens: 3350, CompletionTokens: 868, Cost: $0.00068
+2025-11-14 15:23:38,420 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_compat.py
+2025-11-14 15:23:38,719 - Knowledge - INFO - [LLM_CALL] Completed: upload.py:chunk1, Duration: 16403ms, PromptTokens: 2776, CompletionTokens: 324, Cost: $0.00041
+2025-11-14 15:23:39,093 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/lib/upload.py
+2025-11-14 15:23:39,093 - Knowledge - INFO - [LLM_CALL] Completed: _files.py:chunk1, Duration: 23081ms, PromptTokens: 2430, CompletionTokens: 547, Cost: $0.00046
+2025-11-14 15:23:39,843 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_files.py
+2025-11-14 15:23:42,125 - Knowledge - INFO - [LLM_CALL] Completed: _client.py:chunk1, Duration: 22321ms, PromptTokens: 7784, CompletionTokens: 534, Cost: $0.00099
+2025-11-14 15:23:42,413 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_client.py
+2025-11-14 15:23:43,796 - Knowledge - INFO - [LLM_CALL] Completed: _utils.py:chunk1, Duration: 32900ms, PromptTokens: 6474, CompletionTokens: 1351, Cost: $0.00119
+2025-11-14 15:23:44,391 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_utils.py
+2025-11-14 15:23:44,397 - Knowledge - INFO - [LLM_CALL] Completed: _types.py:chunk1, Duration: 25297ms, PromptTokens: 5446, CompletionTokens: 533, Cost: $0.00076
+2025-11-14 15:23:45,637 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_types.py
+2025-11-14 15:23:45,639 - Knowledge - INFO - [LLM_CALL] Completed: pagination.py:chunk1, Duration: 31976ms, PromptTokens: 3930, CompletionTokens: 784, Cost: $0.00071
+2025-11-14 15:23:46,088 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/pagination.py
+2025-11-14 15:23:46,934 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/documents.py
+2025-11-14 15:23:47,267 - Knowledge - INFO - [LLM_CALL] Completed: _models.py:chunk1, Duration: 35350ms, PromptTokens: 8120, CompletionTokens: 758, Cost: $0.00112
+2025-11-14 15:23:47,684 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_models.py
+2025-11-14 15:23:47,836 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 269, Duration: 0ms
+2025-11-14 15:23:48,200 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 364ms
+2025-11-14 15:23:48,694 - Knowledge - INFO - Progress: 57.1% | Files: 53/91 | Rate: 0.83 files/sec | Queue: 0
+2025-11-14 15:23:49,509 - Knowledge - INFO - [LLM_CALL] Completed: _response.py:chunk1, Duration: 26459ms, PromptTokens: 4854, CompletionTokens: 475, Cost: $0.00068
+2025-11-14 15:23:50,300 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_response.py
+2025-11-14 15:23:50,625 - Knowledge - INFO - [LLM_CALL] Completed: contents.py:chunk1, Duration: 31977ms, PromptTokens: 4258, CompletionTokens: 448, Cost: $0.00060
+2025-11-14 15:23:50,853 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/contents.py
+2025-11-14 15:23:50,868 - Knowledge - INFO - [LLM_CALL] Completed: _base_client.py:chunk1, Duration: 24367ms, PromptTokens: 26618, CompletionTokens: 1476, Cost: $0.00325
+2025-11-14 15:23:51,477 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_base_client.py
+2025-11-14 15:23:51,496 - Knowledge - INFO - [LLM_CALL] Completed: projects.py:chunk1, Duration: 29397ms, PromptTokens: 5586, CompletionTokens: 463, Cost: $0.00074
+2025-11-14 15:23:51,767 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/projects.py
+2025-11-14 15:23:51,795 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:51,825 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:51,826 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:52,231 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_proxy.py
+2025-11-14 15:23:53,045 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_models.py
+2025-11-14 15:23:53,114 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/documents.py
+2025-11-14 15:23:53,121 - Knowledge - INFO - [LLM_CALL] Completed: artifacts.py:chunk1, Duration: 37899ms, PromptTokens: 5812, CompletionTokens: 480, Cost: $0.00077
+2025-11-14 15:23:53,220 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_transform.py
+2025-11-14 15:23:53,327 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_resource.py
+2025-11-14 15:23:53,434 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/__init__.py
+2025-11-14 15:23:53,504 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/artifacts.py
+2025-11-14 15:23:53,598 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_logs.py
+2025-11-14 15:23:53,665 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/pagination.py
+2025-11-14 15:23:53,772 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/__init__.py
+2025-11-14 15:23:54,089 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/contents.py
+2025-11-14 15:23:54,102 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/__init__.py
+2025-11-14 15:23:54,219 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_files.py
+2025-11-14 15:23:54,285 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_types.py
+2025-11-14 15:23:54,558 - Knowledge - INFO - [LLM_CALL] Completed: webhooks.py:chunk1, Duration: 28245ms, PromptTokens: 6884, CompletionTokens: 527, Cost: $0.00090
+2025-11-14 15:23:54,560 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_utils/_utils.py
+2025-11-14 15:23:54,566 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_client.py
+2025-11-14 15:23:54,677 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/lib/upload.py
+2025-11-14 15:23:54,797 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/webhooks.py
+2025-11-14 15:23:54,877 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_streaming.py
+2025-11-14 15:23:54,987 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_response.py
+2025-11-14 15:23:55,072 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/__init__.py
+2025-11-14 15:23:55,479 - Knowledge - INFO - [LLM_CALL] Completed: docsets.py:chunk1, Duration: 23372ms, PromptTokens: 6908, CompletionTokens: 560, Cost: $0.00091
+2025-11-14 15:23:55,490 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_exceptions.py
+2025-11-14 15:23:55,567 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook_list_params.py
+2025-11-14 15:23:55,643 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_base_client.py
+2025-11-14 15:23:55,708 - Knowledge - INFO - done ingest for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/docsets.py
+2025-11-14 15:23:55,775 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_version.py
+2025-11-14 15:23:55,889 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/document_list_params.py
+2025-11-14 15:23:55,967 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/noxfile.py
+2025-11-14 15:23:56,129 - Knowledge - INFO - Processing batch of 10 files
+2025-11-14 15:23:56,138 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_compat.py
+2025-11-14 15:23:56,211 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/webhook_create_params.py
+2025-11-14 15:23:56,280 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/pyproject.toml
+2025-11-14 15:23:56,404 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/contents.py
+2025-11-14 15:23:56,469 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/_qs.py
+2025-11-14 15:23:56,543 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/types/project_list_params.py
+2025-11-14 15:23:56,622 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/api.md
+2025-11-14 15:23:56,702 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/documents/__init__.py
+2025-11-14 15:23:57,118 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/artifacts.py
+2025-11-14 15:23:57,313 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/contents.py
+2025-11-14 15:23:57,554 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/artifacts/__init__.py
+2025-11-14 15:23:57,746 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/projects.py
+2025-11-14 15:23:58,002 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 270, Duration: 0ms
+2025-11-14 15:23:58,101 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/projects/__init__.py
+2025-11-14 15:23:58,197 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 195ms
+2025-11-14 15:23:58,326 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/webhooks.py
+2025-11-14 15:23:58,379 - Knowledge - INFO - Progress: 100.0% | Files: 91/91 | Rate: 1.23 files/sec | Queue: 0
+2025-11-14 15:23:58,517 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/workspaces.py
+2025-11-14 15:23:58,710 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225166/b7042fn/docugami-python-225166/src/docugami/resources/docsets/docsets.py
+2025-11-14 15:23:59,519 - Knowledge - INFO - Knowledge creation complete
+2025-11-14 15:23:59,712 - Knowledge - INFO - ==================================================
+2025-11-14 15:23:59,885 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-11-14 15:24:00,050 - Knowledge - INFO - ==================================================
+2025-11-14 15:24:00,252 - Knowledge - INFO - Total processing time: 75.86 seconds (1.26 minutes)
+2025-11-14 15:24:00,432 - Knowledge - INFO - Files processed: 0
+2025-11-14 15:24:00,588 - Knowledge - INFO - Processing rate: 0.00 files/second
+2025-11-14 15:24:00,746 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2025-11-14 15:24:00,917 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2025-11-14 15:24:01,111 - Knowledge - INFO - LLM Processing: 497.16s (655.4%)
+2025-11-14 15:24:01,292 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2025-11-14 15:24:01,464 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2025-11-14 15:24:01,620 - Knowledge - INFO - WebSocket Communication: 0.89s (1.2%)
+2025-11-14 15:24:01,787 - Knowledge - INFO - 
+[LLM_STATS]
+2025-11-14 15:24:01,949 - Knowledge - INFO - Total LLM calls: 20
+2025-11-14 15:24:02,118 - Knowledge - INFO - Average LLM response time: 24858ms
+2025-11-14 15:24:02,305 - Knowledge - INFO - Average prompt tokens: 6003.8
+2025-11-14 15:24:02,462 - Knowledge - INFO - Average completion tokens: 650.4
+2025-11-14 15:24:02,606 - Knowledge - INFO - Total prompt tokens: 120076
+2025-11-14 15:24:02,770 - Knowledge - INFO - Total completion tokens: 13008
+2025-11-14 15:24:02,933 - Knowledge - INFO - Total LLM cost: $0.0172
+2025-11-14 15:24:03,093 - Knowledge - INFO - 
+[DATABASE_STATS]
+2025-11-14 15:24:03,297 - Knowledge - INFO - MongoDB operations: 0
+2025-11-14 15:24:03,468 - Knowledge - INFO - Redis operations: 0
+2025-11-14 15:24:03,632 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2025-11-14 15:24:03,792 - Knowledge - INFO - WebSocket messages sent: 6
+2025-11-14 15:24:03,959 - Knowledge - INFO - Average message size: 134.8 bytes
+2025-11-14 15:24:04,107 - Knowledge - INFO - 
+[WORKER_STATS]
+2025-11-14 15:24:04,302 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2025-11-14 15:24:04,507 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2025-11-14 15:24:04,673 - Knowledge - INFO - ==================================================
+2025-11-14 15:24:04,823 - Knowledge - INFO - ==================================================
+2025-11-14 15:24:05,008 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-11-14 15:24:05,209 - Knowledge - INFO - ==================================================
+2025-11-14 15:24:05,365 - Knowledge - INFO - Total processing time: 81.02 seconds (1.35 minutes)
+2025-11-14 15:24:05,513 - Knowledge - INFO - Files processed: 91 of 91
+2025-11-14 15:24:05,663 - Knowledge - INFO - Processing rate: 1.12 files/second
+2025-11-14 15:24:05,860 - Knowledge - INFO - WebSocket messages sent: 3
+2025-11-14 15:24:06,012 - Knowledge - INFO - MongoDB operations: 91
+2025-11-14 15:24:06,163 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2025-11-14 15:24:06,326 - Knowledge - INFO - LLM costs: $0.0188
+2025-11-14 15:24:06,508 - Knowledge - INFO - Prompt tokens: 132224
+2025-11-14 15:24:06,659 - Knowledge - INFO - Completion tokens: 14011
+2025-11-14 15:24:06,842 - Knowledge - INFO - Updating org costs, total cost: 0.018826799999999994
+2025-11-14 15:24:08,017 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 268, Duration: 0ms
+2025-11-14 15:24:08,234 - Knowledge - INFO - Saving knowledge to Redis...
+2025-11-14 15:24:08,416 - Knowledge - INFO - Knowledge saved to Redis successfully
